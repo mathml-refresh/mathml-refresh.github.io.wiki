@@ -1,22 +1,14 @@
-# TODO
-
-* Remove presentation/mspace-children.html from WebKit.
 * mathml/presentation-markup/fractions/frac-created-dynamically-*.html
   They should use <mn> for numbers, they should use reftest-wait and modify content after page load + forcing a reflow.
-* https://github.com/web-platform-tests/wpt/pull/16075
 
-# WebKit tests
+* presentation/mo-paint-lspace-rspace.html
+  Remove it from WebKit
+  https://github.com/web-platform-tests/wpt/pull/15948
 
-* https://github.com/web-platform-tests/wpt/pull/15722
-  mathml/presentation-markup/spaces/mspace-children.html
+* mathml/presentation-markup/spaces/mspace-children.html
+  Remove it from WebKit
+  https://github.com/web-platform-tests/wpt/pull/15722
 
-* https://github.com/web-platform-tests/wpt/pull/15301
-  mathml/presentation-markup/fractions/frac-color-001.html
-  mathml/presentation-markup/fractions/frac-linethickness-001.html
-  mathml/presentation-markup/fractions/frac-linethickness-002.html
-  mathml/presentation-markup/fractions/frac-linethickness-003.html
-  mathml/presentation-markup/fractions/frac-mrow-001.html
-  mathml/presentation-markup/fractions/frac-numalign-denomalign-001.html
-  DONE
-
-# Gecko tests
+* mathml/relations/html5-tree/href-click-3.html
+  Make it work in WebKit (https://bugs.webkit.org/show_bug.cgi?id=187039) or Gecko (https://bugzilla.mozilla.org/show_bug.cgi?id=1530110).
+  https://github.com/web-platform-tests/wpt/pull/15530
