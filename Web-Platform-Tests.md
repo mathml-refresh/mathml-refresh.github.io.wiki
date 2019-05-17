@@ -1,6 +1,4 @@
-# Tests to write
-
-* https://github.com/mathml-refresh/mathml/issues?q=is%3Aopen+is%3Aissue+label%3A%22need+tests%22+-label%3A%22need+resolution%22
+* Tests to write: https://github.com/mathml-refresh/mathml/issues?q=is%3Aopen+is%3Aissue+label%3A%22need+tests%22+-label%3A%22need+resolution%22
 
 * https://github.com/web-platform-tests/wpt/pull/16075
   mathml/presentation-markup/fractions/frac-created-dynamically-*.html
