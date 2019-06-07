@@ -12,7 +12,7 @@
 
 * https://github.com/web-platform-tests/wpt/pull/16369
   mathml/relations/html5-tree/required-extensions-1.html
-  Remove hasExtension() from Gecko ( https://bugzilla.mozilla.org/show_bug.cgi?id=1133175 ) and WebKit?
+  Remove hasExtension() from Gecko ( https://bugzilla.mozilla.org/show_bug.cgi?id=1133175 ) and WebKit ( https://bugs.webkit.org/show_bug.cgi?id=198652 ).
 
 * https://github.com/web-platform-tests/wpt/pull/16050
   mathml/relations/css-styling/lengths-1.html
