@@ -3,10 +3,6 @@
 * https://github.com/web-platform-tests/wpt/pull/17215
     Remove presentation/mo-form.html, mo-form-dynamic.html, mo-form-fallback.html and mo-form-minus-plus.html from WebKit.
 
-* https://github.com/web-platform-tests/wpt/pull/16075
-  mathml/presentation-markup/fractions/frac-created-dynamically-*.html
-  They should use <mn> for numbers, they should use reftest-wait and modify content after page load + forcing a reflow.
-
 * https://github.com/web-platform-tests/wpt/pull/16575
   mathml/relations/css-styling/dynamic-dir-1.html
   Remove layout/reftests/mathml/dir-11.html from Mozilla. 
