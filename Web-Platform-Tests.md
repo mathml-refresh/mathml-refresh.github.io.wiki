@@ -36,3 +36,6 @@
 
 * https://github.com/web-platform-tests/wpt/pull/17345
  Remove direction-overall.html, direction.html, direction-token.html.
+
+* https://github.com/web-platform-tests/wpt/pull/17354
+ Remove mo-movablelimits-dynamic.html, mo-movablelimits-default.html and mo-movablelimits.html.
