@@ -33,3 +33,6 @@
 
 * https://github.com/web-platform-tests/wpt/pull/17309
  Remove lengths-2.html and rename lengths-3.html to lengths-2.html.
+
+* https://github.com/web-platform-tests/wpt/pull/17345
+ Remove direction-overall.html, direction.html, direction-token.html.
