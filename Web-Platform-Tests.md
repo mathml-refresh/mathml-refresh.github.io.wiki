@@ -18,6 +18,11 @@
   mathml/relations/css-styling/lengths-1.html
   Carefully import this back to WebKit (ensure non-core is still tested).
 
+* https://github.com/web-platform-tests/wpt/pull/17907
+  mathml/presentation-markup/fractions/frac-linethickness-002.html
+  mathml/relations/css-styling/lengths-2.html
+  Carefully import this back to WebKit (ensure non-core is still tested).
+
 * https://github.com/web-platform-tests/wpt/pull/15836
   mathml/presentation-markup/fractions/frac-linethickness-001.html
   Carefully import this back to WebKit (ensure non-core is still tested).
