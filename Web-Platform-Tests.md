@@ -5,7 +5,7 @@ Ideas for tests:
 
 - Empty elements, too many elements https://github.com/mathml-refresh/mathml/issues/15
 - Dynamic tests (attributes add/remove, children add/remove). https://github.com/mathml-refresh/mathml/issues/57
-- Foreground/background paint-order (Ahem) https://github.com/mathml-refresh/mathml/issues/52
+- Foreground/background paint-order (use Ahem fonts for testing) https://github.com/mathml-refresh/mathml/issues/52
 - Test script-level, math-style
 - Line-breaking (add test? polyfill?)
 - Write tests for block percentage (Neil?). Set on mrow, mtable, math, divs
