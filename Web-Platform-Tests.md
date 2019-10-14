@@ -1,5 +1,10 @@
 * Tests to write: https://github.com/mathml-refresh/mathml/issues?q=is%3Aopen+is%3Aissue+label%3A%22need+tests%22+-label%3A%22need+resolution%22
+-----------------------------
 
+Ideas:
+
+
+----------------------------
 * https://github.com/web-platform-tests/wpt/pull/17215
     Remove presentation/mo-form.html, mo-form-dynamic.html, mo-form-fallback.html and mo-form-minus-plus.html from WebKit.
 
