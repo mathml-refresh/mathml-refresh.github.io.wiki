@@ -1,8 +1,16 @@
 * Tests to write: https://github.com/mathml-refresh/mathml/issues?q=is%3Aopen+is%3Aissue+label%3A%22need+tests%22+-label%3A%22need+resolution%22
 -----------------------------
 
-Ideas:
+Ideas for tests:
 
+- Empty elements, too many elements https://github.com/mathml-refresh/mathml/issues/15
+- Dynamic tests (attributes add/remove, children add/remove). https://github.com/mathml-refresh/mathml/issues/57
+- Foreground/background paint-order (Ahem) https://github.com/mathml-refresh/mathml/issues/52
+- Test script-level, math-style
+- Line-breaking (add test? polyfill?)
+- Write tests for block percentage (Neil?). Set on mrow, mtable, math, divs
+- Set the inline offset of the child to inline-offset and its block offset such that the baseline of the child is aligned with the baseline. -> write in terms of first baseline
+- Test baseline for all elements (mfrac)
 
 ----------------------------
 * https://github.com/web-platform-tests/wpt/pull/17215
