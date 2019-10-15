@@ -46,9 +46,6 @@ Ideas for tests:
 * https://github.com/web-platform-tests/wpt/pull/17309
  Remove lengths-2.html and rename lengths-3.html to lengths-2.html.
 
-* https://github.com/web-platform-tests/wpt/pull/17345
- Remove direction-overall.html, direction.html, direction-token.html.
-
 Has Patch (https://bugs.webkit.org/show_bug.cgi?id=202979):
 
 * https://github.com/web-platform-tests/wpt/pull/17354
@@ -56,6 +53,9 @@ Has Patch (https://bugs.webkit.org/show_bug.cgi?id=202979):
 
 * https://github.com/web-platform-tests/wpt/pull/15948
   Remove presentation/mo-paint-lspace-rspace.html from WebKit
+
+* https://github.com/web-platform-tests/wpt/pull/17345
+ Remove direction-overall.html, direction.html, direction-token.html.
 
 Keep as-is:  
 * https://github.com/web-platform-tests/wpt/pull/15722
