@@ -32,6 +32,7 @@ Ideas for tests:
 * https://github.com/web-platform-tests/wpt/pull/15530
   Make mathml/relations/html5-tree/href-click-3.html work in WebKit (https://bugs.webkit.org/show_bug.cgi?id=187039).
 
+Done:
 * https://github.com/web-platform-tests/wpt/pull/17309
  Remove lengths-2.html and rename lengths-3.html to lengths-2.html.
 
