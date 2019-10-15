@@ -39,12 +39,6 @@ Ideas for tests:
 * https://github.com/web-platform-tests/wpt/pull/15836
   mathml/presentation-markup/fractions/frac-linethickness-001.html
   Carefully import this back to WebKit (ensure non-core is still tested).
-
-* https://github.com/web-platform-tests/wpt/pull/15948
-  Remove presentation/mo-paint-lspace-rspace.html from WebKit
-  
-* https://github.com/web-platform-tests/wpt/pull/15722
-  Remove mathml/presentation-markup/spaces/mspace-children.html from WebKit
   
 * https://github.com/web-platform-tests/wpt/pull/15530
   Make mathml/relations/html5-tree/href-click-3.html work in WebKit (https://bugs.webkit.org/show_bug.cgi?id=187039) or Gecko (https://bugzilla.mozilla.org/show_bug.cgi?id=1530110).
@@ -57,3 +51,11 @@ Ideas for tests:
 
 * https://github.com/web-platform-tests/wpt/pull/17354
  Remove mo-movablelimits-dynamic.html, mo-movablelimits-default.html and mo-movablelimits.html.
+
+Has Patch:
+
+* https://github.com/web-platform-tests/wpt/pull/15948
+  Remove presentation/mo-paint-lspace-rspace.html from WebKit
+  
+* https://github.com/web-platform-tests/wpt/pull/15722
+  Remove mathml/presentation-markup/spaces/mspace-children.html from WebKit
