@@ -28,7 +28,7 @@ Ideas for tests:
   Carefully import this back to WebKit (ensure non-core is still tested).
   
 * https://github.com/web-platform-tests/wpt/pull/15530
-  Make mathml/relations/html5-tree/href-click-3.html work in WebKit (https://bugs.webkit.org/show_bug.cgi?id=187039).
+  Make mathml/relations/html5-tree/href-click-3.html work in WebKit (https://bugs.webkit.org/show_bug.cgi?id=187039), depends on WebDriver support.
 
 Done:
 * https://github.com/web-platform-tests/wpt/pull/17309
