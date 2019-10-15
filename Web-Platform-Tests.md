@@ -52,7 +52,7 @@ Ideas for tests:
 * https://github.com/web-platform-tests/wpt/pull/17354
  Remove mo-movablelimits-dynamic.html, mo-movablelimits-default.html and mo-movablelimits.html.
 
-Has Patch:
+Has Patch (https://bugs.webkit.org/show_bug.cgi?id=202979):
 
 * https://github.com/web-platform-tests/wpt/pull/15948
   Remove presentation/mo-paint-lspace-rspace.html from WebKit
