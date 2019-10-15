@@ -16,10 +16,6 @@ Ideas for tests:
 * https://github.com/web-platform-tests/wpt/pull/17215
     Remove presentation/mo-form.html, mo-form-dynamic.html, mo-form-fallback.html and mo-form-minus-plus.html from WebKit.
 
-* https://github.com/web-platform-tests/wpt/pull/16369
-  mathml/relations/html5-tree/required-extensions-1.html
-  Remove hasExtension() from WebKit ( https://bugs.webkit.org/show_bug.cgi?id=198652 ).
-
 * https://github.com/web-platform-tests/wpt/pull/16050
   mathml/relations/css-styling/lengths-1.html
   Carefully import this back to WebKit (ensure non-core is still tested).
@@ -56,3 +52,8 @@ Has Patch (https://bugs.webkit.org/show_bug.cgi?id=202979):
 Keep as-is:  
 * https://github.com/web-platform-tests/wpt/pull/15722
   Remove mathml/presentation-markup/spaces/mspace-children.html from WebKit
+
+Depends on Apple:
+* https://github.com/web-platform-tests/wpt/pull/16369
+  mathml/relations/html5-tree/required-extensions-1.html
+  Remove hasExtension() from WebKit ( https://bugs.webkit.org/show_bug.cgi?id=198652 ).
