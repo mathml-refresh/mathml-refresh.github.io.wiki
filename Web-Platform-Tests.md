@@ -56,6 +56,7 @@ Has Patch (https://bugs.webkit.org/show_bug.cgi?id=202979):
 
 * https://github.com/web-platform-tests/wpt/pull/15948
   Remove presentation/mo-paint-lspace-rspace.html from WebKit
-  
+
+Keep as-is:  
 * https://github.com/web-platform-tests/wpt/pull/15722
   Remove mathml/presentation-markup/spaces/mspace-children.html from WebKit
