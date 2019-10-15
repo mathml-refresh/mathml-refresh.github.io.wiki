@@ -13,8 +13,6 @@ Ideas for tests:
 - Test baseline for all elements (mfrac)
 
 ----------------------------
-* https://github.com/web-platform-tests/wpt/pull/17215
-    Remove presentation/mo-form.html, mo-form-dynamic.html, mo-form-fallback.html and mo-form-minus-plus.html from WebKit.
 
 * https://github.com/web-platform-tests/wpt/pull/16050
   mathml/relations/css-styling/lengths-1.html
@@ -37,6 +35,9 @@ Done:
  Remove lengths-2.html and rename lengths-3.html to lengths-2.html.
 
 Has Patch (https://bugs.webkit.org/show_bug.cgi?id=202979):
+
+* https://github.com/web-platform-tests/wpt/pull/17215
+    Remove presentation/mo-form.html, mo-form-dynamic.html, mo-form-fallback.html and mo-form-minus-plus.html from WebKit.
 
 * https://github.com/web-platform-tests/wpt/pull/17354
  Remove mo-movablelimits-dynamic.html, mo-movablelimits-default.html and mo-movablelimits.html.
